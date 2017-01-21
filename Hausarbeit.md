@@ -27,7 +27,7 @@ Im Laufe dieses Projektes wurde sich mit verschiedenen Softwaretechnologien und 
 
 ## 2.1 Python 3.X
 
-## 2.2 Jupiter Notebooks
+## 2.2 Jupiter Notebooks & matplotlib
 
 ## 2.3 skimage
 
@@ -45,7 +45,7 @@ Im Laufe dieses Projektes wurde sich mit verschiedenen Softwaretechnologien und 
 
 ## 3.2 Kreiserkennung
 
-## 3.3 Selektion der Kreise anhand der Farbe
+## 3.3 Selektion der Kreise anhand der Größe & Farbe
 
 ### 3.3.1 HSV-Farbmodell
 

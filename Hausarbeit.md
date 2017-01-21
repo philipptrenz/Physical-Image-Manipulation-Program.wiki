@@ -1,4 +1,5 @@
 # 1. Einleitung
+Die im Laufe des fünften Semesters gestellte Aufgabe im Seminar_ Digitale Bildverarbeitung_ beinhaltete die Implementatierung einer Software zur graphischen Kreiserkennung in Python mithilfe der Scikit-image Bibliothek.
 
 ## 1.1 Motivation
 

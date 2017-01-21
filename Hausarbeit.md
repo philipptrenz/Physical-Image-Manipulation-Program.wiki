@@ -4,6 +4,7 @@ Die im Laufe des fünften Semesters gestellte Aufgabe im Seminar_ Digitale Bildv
 ## 1.1 Motivation (vlt. Einleitung & Motivation als 1 Abschnitt?)
 Die Mindesterwartung lag bei der Erkennung von Kreisen auf vorbestimmten Graphiken oder Photografien. Der Bestrebsamkeit, beziehungsweise Langeweile der Verfasser geschuldetet, wurde sich allerdings dafür entschieden, eine interaktive, auf einer Kreiserkennung basierende Anwendung zu erstellen, die sich zur Vorführung am Tag der offenen Tür eignet.
 
+
 ## 1.2 Aufgabenstellung
 
 # 2. Projektideen

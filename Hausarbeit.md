@@ -1,13 +1,39 @@
-# Einleitung
+# 1. Einleitung
 
-## Motivation
+## 1.1 Motivation
 
-## Aufgabenstellung
+## 1.2 Aufgabenstellung
 
-# Projektideen
+# 2. Projektideen
 
-## Computergestütztes Damespiel
+## 2.1 Computergestütztes Damespiel
 
 Raspberry Pi ...
 
-## 
+## 2.2 Physical Image Manipulation Program
+
+...
+
+# 3. Software-Aufbau
+
+## 3.1 Software-Umgebung
+
+* Python 3.X
+* skimage
+* pygame
+
+## 3.1 Grundsätzliche Funktionsweise
+
+## 3.2 Kreiserkennung (generell)
+
+## 3.3 Selektierung der Kreise anhand der Farbe
+
+### 3.3.1 HSV-Farbmodell
+
+### 3.3.2 Kalibrierungsalgorithmus
+
+...
+
+## 3.4 
+
+...

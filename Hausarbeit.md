@@ -1,11 +1,17 @@
 # 1. Einleitung
 Die im Laufe des fünften Semesters gestellte Aufgabe im Seminar_ Digitale Bildverarbeitung_ beinhaltete die Implementierung einer Software zur graphischen Kreiserkennung in Python mithilfe der Scikit-image Bibliothek sowie die Dokumentation selbiger als Hausarbeit.
 
-## 1.1 Motivation (vlt. Einleitung & Motivation als 1 Abschnitt?)
 Die Mindesterwartung lag bei der Erkennung von Kreisen auf vorbestimmten Graphiken oder Photografien. Der Bestrebsamkeit, beziehungsweise Langeweile der Verfasser geschuldetet, wurde sich allerdings dafür entschieden, eine interaktive, auf einer Kreiserkennung basierende Anwendung zu erstellen, die sich zur Vorführung am Tag der offenen Tür eignet.
 
 
-## 1.2 Aufgabenstellung
+## 1.1 Idee 1: Physisches Damespiel gegen eine AI
+Das erste Ziel, auf welches mehrere Monate hingearbeitet wurde, war die Entwicklung eines Damespiels auf einem Raspberry Pi.
+Es war angedacht, den Computer, mit der Kamera nach unten, über ein Damefeld zu hängen und Zug für Zug das Spielfeld visuell auslesen zu lassen.
+Das Spielbrett sollte auf einem, an den Pi angeschlossenen Bildschirm projiziert werden. Der menschliche Spieler würde per Hand runde Spielsteine auf dem Bildschirm plazieren und der Computer seine Spielsteine direkt über dem Feld einblenden. Nach jedem Zug des Menschen würde der Computer den aktuellen Spielstand einlesen, also die Kreispositionen und (durch die verschiedene Färbung der Steine) ihre Zugehörigkeit analysieren, und darauf aufbauen seinen nächsten Zug planen.
+Dazu war die Verwendung des Minimax Algorithmus angedacht.
+
+Diese Idee ist nicht nur durch die Aspekte der digitalen Bildverarbeitung, sondern auch durch den Spieleaspekt interessant, sowie durch die Leistungseinbußen, die der Pi im Vergleich zu herkömmlichen Desktop-PCs mit sich bringt.
+Sowohl die Bildanalyse, als auch das intelligente Planen eines Spielzuges müssten rasch geschehen und würden es dem Minimax Algorithmus nicht erlauben, sehr viele Züge im Voraus zu planen.
 
 # 2. Projektideen
 

@@ -14,13 +14,23 @@ Raspberry Pi ...
 
 ...
 
+# 3 Software-Umgebung
+
+Im Laufe dieses Projektes wurde sich mit verschiedenen Softwaretechnologien und -Paketen beschäftigt. Hier wird ein Überblick und die Auswahl zur Implementierung des Projektes gegeben
+
+## 3.1 Python 3.X
+
+## 3.2 Jupiter Notebooks
+
+## 3.3 skimage
+
+## 3.4 Pillow
+
+## 3.5 pyQT
+
+## 3.6 pygame
+
 # 3. Software-Aufbau
-
-## 3.1 Software-Umgebung
-
-* Python 3.X
-* skimage
-* pygame
 
 ## 3.1 Grundsätzliche Funktionsweise
 
@@ -34,6 +44,10 @@ Raspberry Pi ...
 
 ### 3.3.2 Kalibrierungsalgorithmus
 
-...
+# 4. Bedienung
 
-# 4. Fazit
+## 4.1 Installation
+
+## 4.2 Rahmenbedinungen
+
+# 5. Fazit

@@ -25,17 +25,17 @@ Letztlich war das Endziel (hier finden wir noch ein weniger nazi-esques wort), e
 
 Im Laufe dieses Projektes wurde sich mit verschiedenen Softwaretechnologien und -Paketen beschäftigt. Hier wird ein Überblick und die Auswahl zur Implementierung des Projektes gegeben
 
-## 3.1 Python 3.X
+## 2.1 Python 3.X
 
-## 3.2 Jupiter Notebooks
+## 2.2 Jupiter Notebooks
 
-## 3.3 skimage
+## 2.3 skimage
 
-## 3.4 Pillow
+## 2.4 Pillow
 
-## 3.5 pyQT
+## 2.5 pyQT
 
-## 3.6 pygame
+## 2.6 pygame
 
 # 3. Software-Aufbau
 

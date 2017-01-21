@@ -48,6 +48,6 @@ Im Laufe dieses Projektes wurde sich mit verschiedenen Softwaretechnologien und 
 
 ## 4.1 Installation
 
-## 4.2 Rahmenbedinungen
+## 4.2 Rahmenbedingungen
 
 # 5. Fazit

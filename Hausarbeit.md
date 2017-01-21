@@ -7,7 +7,7 @@ Die Mindesterwartung lag bei der Erkennung von Kreisen auf vorbestimmten Graphik
 ## 1.1 Idee 1: Physisches Damespiel gegen eine AI
 Das erste Ziel, auf welches mehrere Monate hingearbeitet wurde, war die Entwicklung eines Damespiels auf einem Raspberry Pi.
 Es war angedacht, den Computer, mit der Kamera nach unten, über ein Damefeld zu hängen und Zug für Zug das Spielfeld visuell auslesen zu lassen.
-Das Spielbrett sollte auf einem, an den Pi angeschlossenen Bildschirm projiziert werden. Der menschliche Spieler würde per Hand runde Spielsteine auf dem Bildschirm plazieren und der Computer seine Spielsteine direkt über dem Feld einblenden. Nach jedem Zug des Menschen würde der Computer den aktuellen Spielstand einlesen, also die Kreispositionen und (durch die verschiedene Färbung der Steine) ihre Zugehörigkeit analysieren, und darauf aufbauen seinen nächsten Zug planen.
+Das Spielbrett sollte auf einem, an den Pi angeschlossenen Bildschirm projiziert werden. Der menschliche Spieler würde per Hand runde Spielsteine auf dem Bildschirm plazieren und der Computer seine Spielsteine direkt über dem Feld einblenden. Nach jedem Zug des Menschen würde der Computer den aktuellen Spielstand einlesen, also die Kreispositionen und (durch die verschiedene Färbung der Steine) ihre Zugehörigkeit analysieren, und darauf aufbauend seinen nächsten Zug planen.
 Dazu war die Verwendung des Minimax Algorithmus angedacht.
 
 Diese Idee ist nicht nur durch die Aspekte der digitalen Bildverarbeitung, sondern auch durch den Spieleaspekt interessant, sowie durch die Leistungseinbußen, die der Pi im Vergleich zu herkömmlichen Desktop-PCs mit sich bringt.

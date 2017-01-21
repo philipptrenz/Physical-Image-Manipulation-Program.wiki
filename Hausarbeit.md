@@ -19,6 +19,8 @@ Im Dezember wurde, trotz des großen Interesses und Enthusiasmus, von der Idee d
 Die Interaktivität sollte beibehalten werden und da bereits vier verschiedenfarbige Spielsteine (unter guter Beleuchtung) identifiziert und voneinander unterschieden werden konnten, war die naheliegende Idee, ein projiziertes Bild durch Verschiebung der vier Ecken zu transformieren (eine Technik, wie sie in der Projektion von Bildern auf Flächen angewandt wir. ![](https://i.stack.imgur.com/5Cceq.gif) (Fußnote oder link zu: https://i.stack.imgur.com/5Cceq.gif).
 Zunächst selbst implementiert, haben wir in der (später näher erläuterten) Scikit-image Bibliothek einen fertigen Algorithmus gefunden.
 
+Letztlich war das Endziel (hier finden wir noch ein weniger nazi-esques wort), ein Bild mittels der Verschiebens von gefärbten Spielsteinen auf einem Tisch, über dem eine Webcam plaziert wird, ein auf dem Bildschirm dargstelltes Bild zu transformieren, wie man es auch von dem Verformungstoll aus Adobe Photoshop kennt.
+
 # 2. Projektideen
 
 ## 2.1 Computergestütztes Damespiel

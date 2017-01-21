@@ -24,9 +24,11 @@ Raspberry Pi ...
 
 ## 3.1 Grundsätzliche Funktionsweise
 
-## 3.2 Kreiserkennung (generell)
+(Programmablauf Schritt für Schritt)
 
-## 3.3 Selektierung der Kreise anhand der Farbe
+## 3.2 Kreiserkennung
+
+## 3.3 Selektion der Kreise anhand der Farbe
 
 ### 3.3.1 HSV-Farbmodell
 
@@ -34,6 +36,4 @@ Raspberry Pi ...
 
 ...
 
-## 3.4 
-
-...
+# 4. Fazit

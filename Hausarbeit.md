@@ -21,12 +21,13 @@ Nach einigen Schwierigkeiten, wie etwas sich verändernde Lichtsituationen und L
 
 ## 1.2 Idee 2: Physical Image Manipulation Program
 
+(Doppelt sich leicht mit meinem Schluss von 1.1)
 Im Dezember wurde, trotz des großen Interesses und Enthusiasmus, von der Idee des Damespiels Abstand genommen, da allein schon die Farbkalibrierung (auf welche in Abschnitt 3.3.2 näher eingegangen wird) sich als deutlich größere Herausforderung entpuppte als erwartet und mit einsetzendem Zeitdruck und dem sich nähernden Abgabetermin der Druck allmählich stieg. Die noch aufzutretenden Schwierigkeiten waren nicht genau einzuschätzen und so wurde entschieden, statt eines komplexen Damespiels eine kurzweiligere und auf der bereits erarbeiteten Kreis- und Farberkennung basierende Anwendung zu erstellen.
 
 Die Interaktivität sollte beibehalten werden und da bereits vier verschiedenfarbige Spielsteine (unter guter Beleuchtung) identifiziert und voneinander unterschieden werden konnten, war die naheliegende Idee, ein projiziertes Bild durch Verschiebung der vier Ecken zu transformieren (eine Technik, wie sie in der Projektion von Bildern oder Videos auf Flächen in der Werbung angewandt wird). ![](https://i.stack.imgur.com/5Cceq.gif) (Fußnote oder link zu: https://i.stack.imgur.com/5Cceq.gif).
 Zunächst selbst implementiert, haben wir in der (später näher erläuterten) Scikit-image Bibliothek einen fertigen Projektionsalgorithmus gefunden.
 
-Letztlich war das Endziel (hier finden wir noch ein weniger nazi-esques wort), ein Bild mittels der Verschiebens von gefärbten Spielsteinen auf einem Tisch, über dem eine Webcam plaziert wird, ein auf dem Bildschirm dargstelltes Bild zu transformieren, wie man es auch von dem Verformungstool aus Adobe Photoshop kennt.
+Letztlich war das finale ziel, ein Bild mittels des Verschiebens von gefärbten Spielsteinen auf einem Tisch, über dem eine Webcam plaziert wird, ein auf dem Bildschirm dargstelltes Bild zu transformieren, wie man es auch von dem Verformungstool aus Adobe Photoshop kennt. Durch die Verarbeitung eines Videostreams sollte eine kontinuierliche Verarbeitung der Bilddaten ermöglicht werden.
 
 # 2. Software-Umgebung
 

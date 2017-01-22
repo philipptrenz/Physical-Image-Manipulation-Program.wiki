@@ -53,7 +53,17 @@ Im Laufe dieses Projektes wurde sich mit verschiedenen Softwaretechnologien und 
 
 ## 3.2 Kreiserkennung
 
+Als erster Schritt wird ein aufgenommenes RGB-Bild in Graustufen gewandelt. Anschließend werden mit Hilfe des Canny-Algorithmus aus dem Scikit-Image Python-Paket alle Kanten im Bild erkannt.
+Der Canny-Filter ist ein mehrstufiger Kantendetektor. Es verwendet einen Filter, welcher auf der Ableitung eines Gauss-Filters basiert, um die Intensität der Gradienten zu berechnen. Der Gauss-Filter verringert die Wirkung des in dem Bild vorhandenen Rauschens. Dann werden mögliche Kanten auf 1-Pixel-Kurven verdünnt, indem nicht-maximale Pixel der Gradientengröße entfernt werden. Schließlich werden Randpixel unter Verwendung einer Hystereseschwellwertbildung auf der Gradientengröße gehalten oder entfernt. (Quelle: http://scikit-image.org/docs/dev/auto_examples/plot_canny.html, 22.01.2017)
+
+Anschließend werden mit Hilfe der Hough-Transformation anhand des vom Canny-Filter gelieferten binären Gradientenbilds Kreise erkannt ... (mehr theoretisches ...)
+
+Sortierung (peak_local_max), Reduzierung der Kandidaten
+
 ## 3.3 Selektion der Kreise anhand der Größe & Farbe
+
+Schließlich werden alle Kreise farblich selektiert. Dafür wird der RGB-Farbwert des jeweiligen Kreismittelpunkts aus dem Originalbild entnommen und in das HSV-Farbmodell konvertiert (s. 3.3.1). Jeder Kanal der HSV-Farbe wird nun mit einem vordefinierten Minimal- und Maximalwert verglichen. Gilt für alle drei Kanäle, dass sich der Kanalwert zwischen Minimum und Maximum befindet, gilt die Farbe als zugeordnet und die Kreismittelpunktskoordinate wird in ein Array mit den Koordinaten der gleichen Farbe gespeichert.
+Dieser Algorithmus ermöglicht, dass nur Kreise, deren Mittelpunkt einem definierten Farbbereich entsprechen, weiterverarbeitet werden. Aus der Bilddatei erkannte Kreise, welche sich nicht aus den Spielsteinen ergeben, sondern aus Lichtreflexionen oder ähnlichem resultieren, können so bei genügender Farbabweichung des Untergrunds zuverlässig aussortiert werden.
 
 ### 3.3.1 HSV-Farbmodell
 

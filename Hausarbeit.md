@@ -93,6 +93,13 @@ Ein weiterer Vorteil ist die hohe Unabhängigkeit des Farbwertes (H) von der Lic
 (Quelle: (3ucky(3all - HSV Cone, URL: https://de.wikipedia.org/wiki/HSV-Farbraum#/media/File:HSV_cone.png, 26.01.2017)
 
 ## 3.4 Kalibrierungsalgorithmus
+Für die Farbselektion ist die vorherige Definition der jeweiligen Farbbereiche notwendig, also das Anlegen der Minimal- und Maximalwerte pro zu erkennender Farbe.
+Dies wurde als iterativer Prozess implementiert, indem der Nutzer mit der Maus in den Mittelpunkt der auf dem Kamerabild dargestellten Spielsteine klickt, womit deren Positionen auf dem Bild gespeichert werden.
+Dies wird mehrfach wiederholt, wobei nach jeder Iteration die Spielsteine bewegt werden und der Nutzer aufgefordert wird, sie in derselben Reihenfolge erneut auszuwählen. Somit werden Bildrauschen und Lichtveränderungen innerhalb der aufgenommenen Bilder kompensiert.
+Wie in 3.2 erläutert werden in erster Stufe anhand des Kamerabildes Kreisformen erkannt.
+Die erkannten Kreise werden anhand der Reihenfolge den Spielsteinen zugeordnet. Zusätzlich erkannte Kreise werden nicht weiter berücksichtigt.
+Im nächsten Schritt wird für die Farbe eines jeden Spielsteins ein erlaubter HSV-Wertebereich definiert.
+Da mehrere Kreise pro Stein erkannt wurden, kann aus deren Minimal- und Maximalwerten je Kanal eine Spanne zulässiger Kanalwerte gebildet werden.
 
 # 4. Bedienung
 

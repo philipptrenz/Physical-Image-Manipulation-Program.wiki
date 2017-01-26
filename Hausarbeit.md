@@ -74,15 +74,24 @@ Anschließend werden mit Hilfe der Hough-Transformation anhand des vom Canny-Fil
 Für jeden Radius wird mithilfe der Hough-Transformation eine Grafik erzeugt, in welcher bestimmte Bildpunkte als Kreiszentren markiert sind. Je intensiver (also heller) die Markierung, desto "besser" wurde der Kreis erkannt.  Anschließend wird die Anzahl der Kreise reduziert, indem je Radius nur eine feste Anzahl von Kreisen, in Qualität absteigend, akzeptiert werden.
 Diese Koordinaten, jeweilige Qualität und die Radii der besten Kreise pro Radius werden je einer Liste hinzugefügt, sodass sie passend ausgewertet werden können. In diesem Fall ist es das Erkennen von runden, farbigen Spielsteinen.
 
-## 3.3
+## 3.3 Farbselektion
 
-Mit einem Algorithmus werden die aus der Kamera-Aufnahme erkannten Kreise anhand ihrer Füllfarbe den Positionen der Spielsteine zugeordnet oder, bei farblicher Nicht-Übereinstimmung, verworfen.
-Nach Qualität sortiert, wird pro erkanntem Kreiszentrum die Pixelfarbe als RGB-Wert aus dem Originalbild (von der Kamera) ausgelesen und in das HSV-Farbmodell konvertiert (Begründung s. 3.3.1). Jeder Kanal der HSV-Farbe wird mit den vordefinierten (s. 3.4) Minimal- und Maximalwerten der gesuchten Farben verglichen. Gilt für alle drei Kanäle, dass sich der Kanalwert zwischen Minimum und Maximum befindet, gilt die Farbe als zugeordnet und die Koordinate des Kreismittelpunkts wird in einer Liste mit den Koordinaten der gleichen Farbe gespeichert.
-Dieser Algorithmus ermöglicht, dass nur Kreise, deren Mittelpunkt einem definierten Farbbereich entsprechen, weiterverarbeitet werden. Aus der Bilddatei erkannte Kreise, welche sich nicht aus den Spielsteinen ergeben, sondern aus Lichtreflexionen oder ähnlichem resultieren, können so bei genügender Farbabweichung des Untergrunds zuverlässig aussortiert werden.
+Mit einem folgendem Verfahren werden die aus der Kamera-Aufnahme erkannten Kreise anhand ihrer Füllfarbe den Positionen der Spielsteine zugeordnet oder, bei farblicher Nicht-Übereinstimmung, verworfen.
+Nach Qualität sortiert wird pro erkanntem Kreiszentrum die Pixelfarbe als RGB-Wert aus dem Originalbild (von der Kamera) ausgelesen und in das HSV-Farbmodell konvertiert (Begründung s. 3.3.1). Jeder Kanal der HSV-Farbe wird mit den vordefinierten (s. 3.4) Minimal- und Maximalwerten der gesuchten Farben verglichen. Gilt für alle drei Kanäle, dass sich der Kanalwert zwischen Minimum und Maximum befindet, gilt die Farbe als zugeordnet und die Koordinate des Kreismittelpunkts wird in einer Liste mit den Koordinaten der gleichen Farbe gespeichert.
+Somit werden nur Kreise, deren Mittelpunkte einem der vordefinierten Farbbereichen entsprechen weiterverarbeitet. Aus der Bilddatei erkannte Kreise, welche sich nicht aus den Spielsteinen ergeben, sondern aus Lichtreflexionen oder ähnlichem resultieren, können so bei genügender Farbabweichung des Untergrunds zuverlässig aussortiert werden.
+Für jede Farbe wird die Position des entsprechenden Spielsteins aus den Kreismittelpunkten gemittelt, womit die Spielsteine geortet wurden.
 
-### 3.3 HSV-Farbmodell
+### 3.3.1 HSV-Farbmodell
+Bei der Farbauswertung und Kalibrierung wurde nach einigem Ausprobieren vom RGB-Farbschema, in welchem die Kamerabilder aufgenommen werden, zum HSV-Farbmodell (Hue, Saturation, Value) gewechselt.
+Dies hat den Grund, dass das Vergleichen von Farben mit dem RGB-Modell sich als sehr unzuverlässig erwies, da, anders als beim HSV-Modell, unterschiedliche Farben nicht zwangsläufig den selben Farbabstand haben.
+Visualisiert wird das HSV-Modell als Kegel.
+Anders als beim additiven RGB-Modell, bei welchem Farben durch die Mischung der drei Farbkanäle entsteht, werden Farben allein im ersten Kanal (H) als Vektor in einem Farbkreis angegeben, der zweite Kanal (S) bestimmt die Sättigung dieser Farbe und der dritte (V) die Helligkeit.
+So können sowohl Nichtfarben (Schwarz und Weiß), wie auch Farbvariationen gut von einander abgegrenzt werden (linearer Farbabstand).
+Ein weiterer Vorteil ist die hohe Unabhängigkeit des Farbwertes (H) von der Lichtsituation. Während sich bei einer helleren Bildausleuchtung im RGB-Raum sämtliche Werte verändern, ist der Kanal H davon wenig beeinflusst.
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/HSV_cone.png/220px-HSV_cone.png)
+(Quelle: (3ucky(3all - HSV Cone, URL: https://de.wikipedia.org/wiki/HSV-Farbraum#/media/File:HSV_cone.png, 26.01.2017)
 
-### 3.4 Kalibrierungsalgorithmus
+## 3.4 Kalibrierungsalgorithmus
 
 # 4. Bedienung
 

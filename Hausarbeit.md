@@ -75,19 +75,24 @@ Unter anderem wurde mit folgenden Algorithmen zur Kantenerkennung verglichen:
 * Scharr
 
 *Kitchen-Rosenfeld:*
+
 ![](https://raw.githubusercontent.com/philipptrenz/Physical-Image-Manipulation-Program/033d02d477132d1fb0efd74f601a127fd9f48c9d/img/1_edges_kitchen_rosenfeld.jpg)
 
 
 *Roberts:*
+
 ![](https://raw.githubusercontent.com/philipptrenz/Physical-Image-Manipulation-Program/033d02d477132d1fb0efd74f601a127fd9f48c9d/img/1_edges_roberts.jpg)
 
 *Sobel:*
+
 ![](https://raw.githubusercontent.com/philipptrenz/Physical-Image-Manipulation-Program/033d02d477132d1fb0efd74f601a127fd9f48c9d/img/1_edges_sobel.jpg)
 
 *Prewitt:*
+
 ![](https://raw.githubusercontent.com/philipptrenz/Physical-Image-Manipulation-Program/033d02d477132d1fb0efd74f601a127fd9f48c9d/img/1_edges_prewitt.jpg)
 
 *Scharr:*
+
 ![](https://raw.githubusercontent.com/philipptrenz/Physical-Image-Manipulation-Program/033d02d477132d1fb0efd74f601a127fd9f48c9d/img/1_edges_scharr.jpg)
 
 Anschließend werden mit Hilfe der Hough-Transformation anhand des vom Canny-Filter gelieferten binären Gradientenbilds Kreise innerhalb einer definierten Bandbreite von Radii erkannt.  

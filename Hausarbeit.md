@@ -72,16 +72,17 @@ Anschließend werden mit Hilfe der Hough-Transformation anhand des vom Canny-Fil
 (Quelle: Tanja Kämpfe - Houghtransformation, URL: https://www.techfak.uni-bielefeld.de/~tkaempfe/lehre/UWvision/UWausarbeitungen/Hough_Transformation_Ausarbeitung.pdf, 26.01.2017)
 
 Für jeden Radius wird mithilfe der Hough-Transformation eine Grafik erzeugt, in welcher bestimmte Bildpunkte als Kreiszentren markiert sind. Je intensiver (also heller) die Markierung, desto "besser" wurde der Kreis erkannt.  Anschließend wird die Anzahl der Kreise reduziert, indem je Radius nur eine feste Anzahl von Kreisen, in Qualität absteigend, akzeptiert werden.
-Sortierung (peak_local_max), Reduzierung der Kandidaten
+Diese Koordinaten, jeweilige Qualität und die Radii der besten Kreise pro Radius werden je einer Liste hinzugefügt, sodass sie passend ausgewertet werden können. In diesem Fall ist es das Erkennen von runden, farbigen Spielsteinen.
 
-## 3.3 Selektion der Kreise anhand der Größe & Farbe
+## 3.3
 
-Schließlich werden alle Kreise farblich selektiert. Dafür wird der RGB-Farbwert des jeweiligen Kreismittelpunkts aus dem Originalbild entnommen und in das HSV-Farbmodell konvertiert (s. 3.3.1). Jeder Kanal der HSV-Farbe wird nun mit einem vordefinierten Minimal- und Maximalwert verglichen. Gilt für alle drei Kanäle, dass sich der Kanalwert zwischen Minimum und Maximum befindet, gilt die Farbe als zugeordnet und die Kreismittelpunktskoordinate wird in ein Array mit den Koordinaten der gleichen Farbe gespeichert.
+Mit einem Algorithmus werden die aus der Kamera-Aufnahme erkannten Kreise anhand ihrer Füllfarbe den Positionen der Spielsteine zugeordnet oder, bei farblicher Nicht-Übereinstimmung, verworfen.
+Nach Qualität sortiert, wird pro erkanntem Kreiszentrum die Pixelfarbe als RGB-Wert aus dem Originalbild (von der Kamera) ausgelesen und in das HSV-Farbmodell konvertiert (Begründung s. 3.3.1). Jeder Kanal der HSV-Farbe wird mit den vordefinierten (s. 3.4) Minimal- und Maximalwerten der gesuchten Farben verglichen. Gilt für alle drei Kanäle, dass sich der Kanalwert zwischen Minimum und Maximum befindet, gilt die Farbe als zugeordnet und die Koordinate des Kreismittelpunkts wird in einer Liste mit den Koordinaten der gleichen Farbe gespeichert.
 Dieser Algorithmus ermöglicht, dass nur Kreise, deren Mittelpunkt einem definierten Farbbereich entsprechen, weiterverarbeitet werden. Aus der Bilddatei erkannte Kreise, welche sich nicht aus den Spielsteinen ergeben, sondern aus Lichtreflexionen oder ähnlichem resultieren, können so bei genügender Farbabweichung des Untergrunds zuverlässig aussortiert werden.
 
-### 3.3.1 HSV-Farbmodell
+### 3.3 HSV-Farbmodell
 
-### 3.3.2 Kalibrierungsalgorithmus
+### 3.4 Kalibrierungsalgorithmus
 
 # 4. Bedienung
 

@@ -57,7 +57,7 @@ Nachfolgend wird der Aufbau der Software des Physical Image Manipulation Program
 
 Als erster Schritt wird ein aufgenommenes RGB-Bild in Graustufen gewandelt. Anschließend werden mit Hilfe des Canny-Algorithmus aus dem Scikit-Image Python-Paket alle Kanten im Bild erkannt.
 Der Canny-Filter ist ein mehrstufiger Kantendetektor. Es verwendet einen Filter, welcher auf der Ableitung eines Gauss-Filters basiert, um die Intensität der Gradienten zu berechnen. Der Gauss-Filter verringert die Wirkung des in dem Bild vorhandenen Rauschens. Dann werden mögliche Kanten auf 1-Pixel-Kurven verdünnt, indem nicht-maximale Pixel der Gradientengröße entfernt werden. Schließlich werden Randpixel unter Verwendung einer Hystereseschwellwertbildung auf der Gradientengröße gehalten oder entfernt. (Quelle: http://scikit-image.org/docs/dev/auto_examples/plot_canny.html, 22.01.2017)
-Trotz dieser Vorkehrungen sollte allerdings eine möglichst ebenmäßige und freie Fläche als Untergrund verwendet werden.
+Trotz dieser Vorkehrungen sollte allerdings eine möglichst ebenmäßige und freie Fläche als Untergrund verwendet werden (s. 4.2).
 
 Anschließend werden mit Hilfe der Hough-Transformation anhand des vom Canny-Filter gelieferten binären Gradientenbilds Kreise erkannt ... (mehr theoretisches ...)
 

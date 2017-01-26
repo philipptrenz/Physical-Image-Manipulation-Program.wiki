@@ -118,7 +118,7 @@ Da mehrere Kreise pro Stein erkannt wurden, kann aus deren Minimal- und Maximalw
 
 ## 2.5 Verwendete Technologien
 
-Im Laufe dieses Projektes wurde sich mit verschiedenen Softwaretechnologien und -Paketen beschäftigt. Hier wird ein Überblick und die Auswahl zur Implementierung des Projektes gegeben
+Im Laufe dieses Projektes wurde sich mit verschiedenen Softwaretechnologien und -Paketen beschäftigt. Hier wird ein Überblick und die Auswahl zur Implementierung des Projektes gegeben.
 
 ### Python 3
 

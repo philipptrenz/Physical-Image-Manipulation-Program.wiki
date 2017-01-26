@@ -122,11 +122,34 @@ Im Laufe dieses Projektes wurde sich mit verschiedenen Softwaretechnologien und 
 
 ### Python 3
 
-### numpy
+Als Vorgabe zu diesem Projekt wurde die Programmiersprache Python in Version 3 verwendet.
+
+> Python ist eine einfach zu lernende, aber mächtige Programmiersprache mit effizienten abstrakten Datenstrukturen und einem einfachen, aber effektiven Ansatz zur objektorientierten Programmierung. Durch die elegante Syntax und die dynamische Typisierung ist Python als interpretierte Sprache sowohl für Skripte als auch für schnelle Anwendungsentwicklung (Rapid Application Development) hervorragend geeignet.
+(Quelle: Michael Markert et al. - Das Python-Tutorial, URL: https://py-tutorial-de.readthedocs.io/de/python-3.3/, 26.01.2017)
+
+Durch einfache und gut lesbare Syntax, ist Python in der Basis eine leicht zu erlernende Programmiersprache. Dadurch, dass der Programmcode meist interpretiert wird, wird Python häufig als Skriptsprache verwendet. Auch in der Wissenschaft erfreut sich Python steigender Beliebtheit. Komplexe Zahlen sind zum Beispiel direkt in die Sprache integriert und es existieren viele Module zur Erweiterung der Grundfunktionalität. Als frei verfübare Open Source-Software bietet Python eine Alternative zu etablierten Programmen wie matlab.
+(Quelle: Carsten Knoll - Python + Wissenschaft, URL: http://wwwpub.zih.tu-dresden.de/~knoll/python/material/2008_knoll_dlit.pdf, 26.01.2017)
+
+Es ergaben sich in diesem Projekt jedoch auch einige Schwierigkeiten beim Einstieg in diese Sprache. Durch die Strukturierung durch Einrückung und den Verzicht auf Klammern hierfür, kam es mehrfach zu Problemen aufgrund von falschen Leerzeichen oder der Vermischung von Leerzeichen und Tabs, welche sich aus der Verwendung unterschiedlicher Texteditoren ergab.
+Zudem fiel der Einstieg in Python besonders daher schwer, da für die Vorlesung einige Zusatzpakete erlernt werden mussten, welche verschiedene Programmierparadigmen verwenden. Diese werden im Nachfolgenden kurz vorgestellt. 
+
+### NumPy
+
+NumPy versteht sich als das Grundsatz-Paket zur wissenschaftlichen Arbeit in Python. Die Programmbibliothek für Python ermöglicht es, große multidimensionale Arrays zu bearbeiten und mit Vektoren und Matrizen umzugehen. Zudem verfügt NumPy über Funktionen für effiziente numerische Berechnungen, da ein Großteil der Funktionalität in kompiliertem C-Code ausgeführt wird. (Quelle: http://www.numpy.org, 26.01.2017)
+
+Diese Bibliothek bot die größte Hürde in diesem Projekt, da NumPy häufig Funktionsaufrufe und eigenwillige Python-Syntax verwendet, um iterative Prozesse umzusetzen. Daher war der Einstieg in diesem Bereich relativ hoch.
 
 ### scikit-image
 
+scikit-image ist eine quelloffene Sammlung von Algorithmen zur Bildverarbeitung in Python. scikit-image wird häufig in Verbindung mit NumPy verwendet und ist dadurch sehr effizient. (Quelle: scikit-image - Image processing in Python, URL: http://scikit-image.org, 26.01.2017)
+
+Die Algorithmen von scikit-image wurde in diesem Projekt verwendet, um die geforderte Aufgabenstellung der Bildverarbeitung zu leisten.
+
 ### pygame
+
+pygame ist eine freie Bibliothek für Python zur Erstellung von Multimedia-Anwendung, wie Spiele. (Quelle: http://www.pygame.org/lofi.html, 26.01.2017)
+
+Diese Bibliothek wurde sowohl zur Ansteuerung der Webcam, als auch als User Interface verwendet.
 
 ### Verworfene Technologien
 

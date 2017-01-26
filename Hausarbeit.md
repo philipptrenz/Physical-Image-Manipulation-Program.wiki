@@ -89,7 +89,7 @@ Anders als beim additiven RGB-Modell, bei welchem Farben durch die Mischung der 
 So können sowohl Nichtfarben (Schwarz und Weiß), wie auch Farbvariationen gut von einander abgegrenzt werden (linearer Farbabstand).
 Ein weiterer Vorteil ist die hohe Unabhängigkeit des Farbwertes (H) von der Lichtsituation. Während sich bei einer helleren Bildausleuchtung im RGB-Raum sämtliche Werte verändern, ist der Kanal H davon wenig beeinflusst.
 
-![](https://de.wikipedia.org/wiki/HSV-Farbraum#/media/File:HSV_cone.png)
+![](https://upload.wikimedia.org/wikipedia/commons/e/ea/HSV_cone.png)
 (Quelle: (3ucky(3all - HSV Cone, URL: https://de.wikipedia.org/wiki/HSV-Farbraum#/media/File:HSV_cone.png, 26.01.2017)
 
 ## 3.4 Kalibrierungsalgorithmus

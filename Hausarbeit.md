@@ -49,6 +49,8 @@ Im Laufe dieses Projektes wurde sich mit verschiedenen Softwaretechnologien und 
 
 ## 3.1 Grundsätzliche Funktionsweise
 
+Nachfolgend wird der Aufbau der Software des Physical Image Manipulation Programs erläutert.
+
 ![](https://github.com/philipptrenz/Physical-Image-Manipulation-Program/blob/master/doku/Physical%20Image%20Manipulation%20Program.jpg?raw=true)
 
 ## 3.2 Kreiserkennung

@@ -55,17 +55,40 @@ Nachfolgend wird der Aufbau der Software des Physical Image Manipulation Program
 
 ## 3.2 Kreiserkennung
 
-Als erster Schritt wird ein aufgenommenes RGB-Bild in Graustufen gewandelt. Anschließend werden mit Hilfe des Canny-Algorithmus aus dem Scikit-Image Python-Paket alle Kanten im Bild erkannt.
+Als erster Schritt wird ein RGB-Bild aufgenommen und in Graustufen gewandelt. 
+
+![](https://raw.githubusercontent.com/philipptrenz/Physical-Image-Manipulation-Program/033d02d477132d1fb0efd74f601a127fd9f48c9d/img/0_photo.jpg)
+
+Anschließend werden mit Hilfe des Canny-Algorithmus aus dem Scikit-Image Python-Paket alle Kanten im Bild erkannt.
+
+
+![](https://raw.githubusercontent.com/philipptrenz/Physical-Image-Manipulation-Program/033d02d477132d1fb0efd74f601a127fd9f48c9d/img/1_edges.jpg)
+
 Der Canny-Filter ist ein mehrstufiger Kantendetektor. Es verwendet einen Filter, welcher auf der Ableitung eines Gauss-Filters basiert, um die Intensität der Gradienten zu berechnen. Der Gauss-Filter verringert die Wirkung des in dem Bild vorhandenen Rauschens. Dann werden mögliche Kanten auf 1-Pixel-Kurven verdünnt, indem nicht-maximale Pixel der Gradientengröße entfernt werden. Schließlich werden Randpixel unter Verwendung einer Hystereseschwellwertbildung auf der Gradientengröße gehalten oder entfernt. (Quelle: scikit-image - Canny edge detector, URL: http://scikit-image.org/docs/dev/auto_examples/plot_canny.html, 22.01.2017)
 Im Vergleich mit anderen Kantenerkennungsalgorithmen fiel auf, dass der Canny-Algorithmus mit zunehmender Auflösung in der Laufzeit deutlich hinter den anderen zurückfällt, jedoch, durch das mehrstufige Verfahren, mit Abstand die besten Ergebnisse erzielt.
 Bei einer geringen Auflösung (wie der von uns verwendeten Auflösung von 640x480 Pixeln) jedoch fällt dieser Unterschied nicht mehr ins Gewicht.
 Unter anderem wurde mit folgenden Algorithmen zur Kantenerkennung verglichen:
-* Förstner
-* Harris
+* Kitchen-Rosenfeld
 * Roberts
 * Sobel
 * Prewitt
 * Scharr
+
+*Kitchen-Rosenfeld:*
+![](https://raw.githubusercontent.com/philipptrenz/Physical-Image-Manipulation-Program/033d02d477132d1fb0efd74f601a127fd9f48c9d/img/1_edges_kitchen_rosenfeld.jpg)
+
+
+*Roberts:*
+![](https://raw.githubusercontent.com/philipptrenz/Physical-Image-Manipulation-Program/033d02d477132d1fb0efd74f601a127fd9f48c9d/img/1_edges_roberts.jpg)
+
+*Sobel:*
+![](https://raw.githubusercontent.com/philipptrenz/Physical-Image-Manipulation-Program/033d02d477132d1fb0efd74f601a127fd9f48c9d/img/1_edges_sobel.jpg)
+
+*Prewitt:*
+![](https://raw.githubusercontent.com/philipptrenz/Physical-Image-Manipulation-Program/033d02d477132d1fb0efd74f601a127fd9f48c9d/img/1_edges_prewitt.jpg)
+
+*Scharr:*
+![](https://raw.githubusercontent.com/philipptrenz/Physical-Image-Manipulation-Program/033d02d477132d1fb0efd74f601a127fd9f48c9d/img/1_edges_scharr.jpg)
 
 Anschließend werden mit Hilfe der Hough-Transformation anhand des vom Canny-Filter gelieferten binären Gradientenbilds Kreise innerhalb einer definierten Bandbreite von Radii erkannt.  
 > die Eingabedaten werden mittels einer geeigneten Transformation in einem Parameterraum (Houghraum) abgebildet, in dem lokale Maxima auf das Auftreten des mit dieser Parameterkombination assoziierten Musters hinweisen.

@@ -99,8 +99,10 @@ Anschließend werden mit Hilfe der Hough-Transformation anhand des vom Canny-Fil
 > die Eingabedaten werden mittels einer geeigneten Transformation in einem Parameterraum (Houghraum) abgebildet, in dem lokale Maxima auf das Auftreten des mit dieser Parameterkombination assoziierten Musters hinweisen.
 (Quelle: Tanja Kämpfe - Houghtransformation, URL: https://www.techfak.uni-bielefeld.de/~tkaempfe/lehre/UWvision/UWausarbeitungen/Hough_Transformation_Ausarbeitung.pdf, 26.01.2017)
 
-Für jeden Radius wird mithilfe der Hough-Transformation eine Grafik erzeugt, in welcher bestimmte Bildpunkte als Kreiszentren markiert sind. Je intensiver (also heller) die Markierung, desto "besser" wurde der Kreis erkannt.  Anschließend wird die Anzahl der Kreise reduziert, indem je Radius nur eine feste Anzahl von Kreisen, in Qualität absteigend, akzeptiert werden.
+Für jeden Radius wird mithilfe der Hough-Transformation eine Grafik erzeugt, in welcher bestimmte Bildpunkte als Kreiszentren markiert sind. Je intensiver (also heller) die Markierung, desto "besser" wurde der Kreis erkannt. Anschließend wird die Anzahl der Kreise reduziert, indem je Radius nur eine feste Anzahl von Kreisen, in Qualität absteigend, akzeptiert werden.
 Diese Koordinaten, jeweilige Qualität und die Radii der besten Kreise pro Radius werden je einer Liste hinzugefügt, sodass sie passend ausgewertet werden können. In diesem Fall ist es das Erkennen von runden, farbigen Spielsteinen.
+
+![](https://raw.githubusercontent.com/philipptrenz/Physical-Image-Manipulation-Program/5c6441f2d1d2b928ed0cb2be415a26ff155233d1/img/2_detected_circles_canny.jpg)
 
 ## 3.3 Farbselektion
 

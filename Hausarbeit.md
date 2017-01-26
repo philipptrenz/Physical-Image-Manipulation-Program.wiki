@@ -29,31 +29,16 @@ Zunächst selbst implementiert, haben wir in der (später näher erläuterten) S
 
 Letztlich war das finale ziel, ein Bild mittels des Verschiebens von gefärbten Spielsteinen auf einem Tisch, über dem eine Webcam plaziert wird, ein auf dem Bildschirm dargstelltes Bild zu transformieren, wie man es auch von dem Verformungstool aus Adobe Photoshop kennt. Durch die Verarbeitung eines Videostreams sollte eine kontinuierliche Verarbeitung der Bilddaten ermöglicht werden.
 
-# 2. Software-Umgebung
 
-Im Laufe dieses Projektes wurde sich mit verschiedenen Softwaretechnologien und -Paketen beschäftigt. Hier wird ein Überblick und die Auswahl zur Implementierung des Projektes gegeben
+# 2. Software-Aufbau
 
-## 2.1 Python 3.X
-
-## 2.2 Jupiter Notebooks & matplotlib
-
-## 2.3 skimage
-
-## 2.4 Pillow
-
-## 2.5 pyQT
-
-## 2.6 pygame
-
-# 3. Software-Aufbau
-
-## 3.1 Grundsätzliche Funktionsweise
+## 2.1 Grundsätzliche Funktionsweise
 
 Nachfolgend wird der Ablauf der Software des Physical Image Manipulation Programs in einem Ablaufdiagramm dargestellt.
 
 ![](https://github.com/philipptrenz/Physical-Image-Manipulation-Program/blob/master/doku/Physical%20Image%20Manipulation%20Program.jpg?raw=true)
 
-## 3.2 Kreiserkennung
+## 2.2 Kreiserkennung
 
 Als erster Schritt wird ein RGB-Bild aufgenommen und in Graustufen gewandelt. 
 
@@ -104,14 +89,14 @@ Diese Koordinaten, jeweilige Qualität und die Radii der besten Kreise pro Radiu
 
 ![](https://raw.githubusercontent.com/philipptrenz/Physical-Image-Manipulation-Program/5c6441f2d1d2b928ed0cb2be415a26ff155233d1/img/2_detected_circles_canny.jpg)
 
-## 3.3 Farbselektion
+## 2.3 Farbselektion
 
 Mit einem folgendem Verfahren werden die aus der Kamera-Aufnahme erkannten Kreise anhand ihrer Füllfarbe den Positionen der Spielsteine zugeordnet oder, bei farblicher Nicht-Übereinstimmung, verworfen.
 Nach Qualität sortiert wird pro erkanntem Kreiszentrum die Pixelfarbe als RGB-Wert aus dem Originalbild (von der Kamera) ausgelesen und in das HSV-Farbmodell konvertiert (Begründung s. 3.3.1). Jeder Kanal der HSV-Farbe wird mit den vordefinierten (s. 3.4) Minimal- und Maximalwerten der gesuchten Farben verglichen. Gilt für alle drei Kanäle, dass sich der Kanalwert zwischen Minimum und Maximum befindet, gilt die Farbe als zugeordnet und die Koordinate des Kreismittelpunkts wird in einer Liste mit den Koordinaten der gleichen Farbe gespeichert.
 Somit werden nur Kreise, deren Mittelpunkte einem der vordefinierten Farbbereichen entsprechen weiterverarbeitet. Aus der Bilddatei erkannte Kreise, welche sich nicht aus den Spielsteinen ergeben, sondern aus Lichtreflexionen oder ähnlichem resultieren, können so bei genügender Farbabweichung des Untergrunds zuverlässig aussortiert werden.
 Für jede Farbe wird die Position des entsprechenden Spielsteins aus den Kreismittelpunkten gemittelt, womit die Spielsteine geortet wurden.
 
-### 3.3.1 HSV-Farbmodell
+### 2.3.1 HSV-Farbmodell
 Bei der Farbauswertung und Kalibrierung wurde nach einigem Ausprobieren vom RGB-Farbschema, in welchem die Kamerabilder aufgenommen werden, zum HSV-Farbmodell (Hue, Saturation, Value) gewechselt.
 Dies hat den Grund, dass das Vergleichen von Farben mit dem RGB-Modell sich als sehr unzuverlässig erwies, da, anders als beim HSV-Modell, unterschiedliche Farben nicht zwangsläufig den selben Farbabstand haben.
 Visualisiert werden kann das HSV-Modell als Kegel.
@@ -122,7 +107,7 @@ Ein weiterer Vorteil ist die hohe Unabhängigkeit des Farbwertes (H) von der Lic
 ![](https://upload.wikimedia.org/wikipedia/commons/e/ea/HSV_cone.png)
 (Quelle: (3ucky(3all - HSV Cone, URL: https://de.wikipedia.org/wiki/HSV-Farbraum#/media/File:HSV_cone.png, 26.01.2017)
 
-## 3.4 Kalibrierungsalgorithmus
+## 2.4 Kalibrierungsalgorithmus
 Für die Farbselektion ist die vorherige Definition der jeweiligen Farbbereiche notwendig, also das Anlegen der Minimal- und Maximalwerte pro zu erkennender Farbe.
 Dies wurde als iterativer Prozess implementiert, indem der Nutzer mit der Maus in den Mittelpunkt der auf dem Kamerabild dargestellten Spielsteine klickt, womit deren Positionen auf dem Bild gespeichert werden.
 Dies wird mehrfach wiederholt, wobei nach jeder Iteration die Spielsteine bewegt werden und der Nutzer aufgefordert wird, sie in derselben Reihenfolge erneut auszuwählen. Somit werden Bildrauschen und Lichtveränderungen innerhalb der aufgenommenen Bilder kompensiert.
@@ -130,6 +115,29 @@ Wie in 3.2 erläutert werden in erster Stufe anhand des Kamerabildes Kreisformen
 Die erkannten Kreise werden anhand der Reihenfolge den Spielsteinen zugeordnet. Zusätzlich erkannte Kreise werden nicht weiter berücksichtigt.
 Im nächsten Schritt wird für die Farbe eines jeden Spielsteins ein erlaubter HSV-Wertebereich definiert.
 Da mehrere Kreise pro Stein erkannt wurden, kann aus deren Minimal- und Maximalwerten je Kanal eine Spanne zulässiger Kanalwerte gebildet werden.
+
+## 2.5 Verwendete Technologien
+
+Im Laufe dieses Projektes wurde sich mit verschiedenen Softwaretechnologien und -Paketen beschäftigt. Hier wird ein Überblick und die Auswahl zur Implementierung des Projektes gegeben
+
+### Python 3
+
+### numpy
+
+### scikit-image
+
+### pygame
+
+### Verworfene Technologien
+
+#### Jupiter Notebooks 
+
+#### matplotlib
+
+#### Pillow
+
+#### pyQT
+
 
 # 4. Bedienung
 

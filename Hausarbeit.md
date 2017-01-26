@@ -49,7 +49,7 @@ Im Laufe dieses Projektes wurde sich mit verschiedenen Softwaretechnologien und 
 
 ## 3.1 Grundsätzliche Funktionsweise
 
-Nachfolgend wird der Aufbau der Software des Physical Image Manipulation Programs erläutert.
+Nachfolgend wird der Ablauf der Software des Physical Image Manipulation Programs in einem Ablaufdiagramm dargestellt.
 
 ![](https://github.com/philipptrenz/Physical-Image-Manipulation-Program/blob/master/doku/Physical%20Image%20Manipulation%20Program.jpg?raw=true)
 

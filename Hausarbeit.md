@@ -67,11 +67,11 @@ Unter anderem wurde mit folgenden Algorithmen zur Kantenerkennung verglichen:
 * Prewitt
 * Scharr
 
-Trotz dieser Vorkehrungen sollte allerdings eine möglichst ebenmäßige und freie Fläche als Untergrund verwendet werden (s. 4.2).
+Anschließend werden mit Hilfe der Hough-Transformation anhand des vom Canny-Filter gelieferten binären Gradientenbilds Kreise innerhalb einer definierten Bandbreite von Radii erkannt.  
+> die Eingabedaten werden mittels einer geeigneten Transformation in einem Parameterraum (Houghraum) abgebildet, in dem lokale Maxima auf das Auftreten des mit dieser Parameterkombination assoziierten Musters hinweisen.
+(Quelle: Tanja Kämpfe - Houghtransformation, URL: https://www.techfak.uni-bielefeld.de/~tkaempfe/lehre/UWvision/UWausarbeitungen/Hough_Transformation_Ausarbeitung.pdf, 26.01.2017)
 
-Anschließend werden mit Hilfe der Hough-Transformation anhand des vom Canny-Filter gelieferten binären Gradientenbilds Kreise innerhalb einer definierten Bandbreite von Radii erkannt.  ... (mehr theoretisches ...)
-https://www.techfak.uni-bielefeld.de/~tkaempfe/lehre/UWvision/UWausarbeitungen/Hough_Transformation_Ausarbeitung.pdf
-
+Für jeden Radius wird mithilfe der Hough-Transformation eine Grafik erzeugt, in welcher bestimmte Bildpunkte als Kreiszentren markiert sind. Je intensiver (also heller) die Markierung, desto "besser" wurde der Kreis erkannt.  Anschließend wird die Anzahl der Kreise reduziert, indem je Radius nur eine feste Anzahl von Kreisen, in Qualität absteigend, akzeptiert werden.
 Sortierung (peak_local_max), Reduzierung der Kandidaten
 
 ## 3.3 Selektion der Kreise anhand der Größe & Farbe

@@ -84,7 +84,7 @@ Für jede Farbe wird die Position des entsprechenden Spielsteins aus den Kreismi
 ### 3.3.1 HSV-Farbmodell
 Bei der Farbauswertung und Kalibrierung wurde nach einigem Ausprobieren vom RGB-Farbschema, in welchem die Kamerabilder aufgenommen werden, zum HSV-Farbmodell (Hue, Saturation, Value) gewechselt.
 Dies hat den Grund, dass das Vergleichen von Farben mit dem RGB-Modell sich als sehr unzuverlässig erwies, da, anders als beim HSV-Modell, unterschiedliche Farben nicht zwangsläufig den selben Farbabstand haben.
-Visualisiert wird das HSV-Modell als Kegel.
+Visualisiert werden kann das HSV-Modell als Kegel.
 Anders als beim additiven RGB-Modell, bei welchem Farben durch die Mischung der drei Farbkanäle entsteht, werden Farben allein im ersten Kanal (H) als Vektor in einem Farbkreis angegeben, der zweite Kanal (S) bestimmt die Sättigung dieser Farbe und der dritte (V) die Helligkeit.
 So können sowohl Nichtfarben (Schwarz und Weiß), wie auch Farbvariationen gut von einander abgegrenzt werden (linearer Farbabstand).
 Ein weiterer Vorteil ist die hohe Unabhängigkeit des Farbwertes (H) von der Lichtsituation. Während sich bei einer helleren Bildausleuchtung im RGB-Raum sämtliche Werte verändern, ist der Kanal H davon wenig beeinflusst.

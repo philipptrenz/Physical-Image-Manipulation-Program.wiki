@@ -166,8 +166,28 @@ Auch die Python Imageing Library (PIL) fand nicht ihren Weg in die Endabgabe, da
 
 # 4. Bedienung
 
-## 4.1 Installation
 
-## 4.2 Rahmenbedingungen
+
+
+## 4.1 Rahmenbedingungen
+
+*Systemvoraussetzungen:*
+* Video4Linux (V4L)-kompatible Kamera
+* Linux-Betriebssystem mit grafischer Oberfläche
+* Python 3.x und Dependencies
+* Vier farbige Spielsteine
+
+*Äußere Umstände:*
+* Ausgewogene Lichtsituation
+* Eine ebene, leere und nicht-spiegelnde Fläche mit genügend farblichem Kontrast zu den Spielsteinen
+* Platzierung der Kamera 
+
+
+## 4.2 Installation
+
+
+
+
+
 
 # 5. Fazit

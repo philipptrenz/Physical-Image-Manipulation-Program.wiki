@@ -164,7 +164,7 @@ Auch die Python Imageing Library (PIL) fand nicht ihren Weg in die Endabgabe, da
 
 
 
-# 4. Bedienung
+# 4. Bedienung (PD)
 
 
 
@@ -235,7 +235,7 @@ Grundsätzlich wird der Nutzer vom Programm selbst in die Bedienung eingeführt,
 Sobald das Programm beginnt, die Steine zu erkennen und das projizierte Bild entsprechend zu transformieren, werden eine Menge Daten in der Konsole ausgegeben, ahand derer sich die Anzahl gefundener Kreise, Informationen zur Performance und die HSV-Werte der einzelnen Steine ablesen lassen.
 
 
-# 5. Fazit
+# 5. Fazit (PD)
 
 - Zu verbessern wäre...
 - Phillips fazit

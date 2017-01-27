@@ -172,22 +172,31 @@ Auch die Python Imageing Library (PIL) fand nicht ihren Weg in die Endabgabe, da
 ## 4.1 Rahmenbedingungen
 
 *Systemvoraussetzungen:*
-* Video4Linux (V4L)-kompatible Kamera
+* Video4Linux (V4L)-kompatible Kamera (in der Abgabe enthalten)
 * Linux-Betriebssystem mit grafischer Oberfläche
 * Python 3.x und Dependencies
-* Vier farbige Spielsteine
+* Vier farbige Spielsteine (in der Abgabe enthalten)
 
 *Äußere Umstände:*
 * Ausgewogene Lichtsituation
 * Eine ebene, leere und nicht-spiegelnde Fläche mit genügend farblichem Kontrast zu den Spielsteinen
-* Platzierung der Kamera 
+* Platzierung der Kamera wie folgt:
 
 
 ## 4.2 Installation
 
+Wir schließen nicht aus, dass sich die Installation als schwierig gestalten kann.
+Schwierige Lichtsituationen, falsche Abstände zwischen der Kamera und den Spielsteinen oder ein problematischer Untergrund können das Programm beeinflussen.
+Aus diesem Grund geschah sowohl die Entwicklung im MoCap, als auch die Vorführung des Prototypen unter sorgfältig kontrollierten Umständen.
+Sollte die Installation daher nicht glücken, können wir die getestete Umgebung im MoCap erneut aufbauen.
 
+## 4.3 Nutzung
 
+Vorweg: Es ist zu beachten, dass Tastatureingaben, um die der Nutzer in der Kommandozeile gebeten wird, nur erkannt werden, wenn das Pygame Fenster (also die grafische Anzeige des Kamerastreams) im Fokus liegt, da sämtlicher Input von Pygame registriert wird.
 
+Grundsätzlich wird der Nutzer vom Programm selbst in die Bedienung eingeführt, in der Kommandozeile werden beispielsweise Hinweise ausgegeben, wie eine Kamera auszuwählen ist (falls mehrere Kameras an den Rechner angeschlossen sind), oder wie die Spielsteine kalibriert werden.
+
+Sobald das Programm beginnt, die Steine zu erkennen und das projizierte Bild entsprechend zu transformieren, werden eine Menge Daten in der Konsole ausgegeben, ahand derer sich die Anzahl gefundener Kreise, Informationen zur Performance und die HSV-Werte der einzelnen Steine ablesen lassen.
 
 
 # 5. Fazit

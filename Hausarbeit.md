@@ -175,7 +175,7 @@ Auch die Python Imageing Library (PIL) fand nicht ihren Weg in die Endabgabe, da
 * Video4Linux (V4L)-kompatible Kamera (Logitech B525 HD Webcam in der Abgabe enthalten, wir empfehlen sie zur Nutzung, da mit ihr getestet wurde, wir brauchen sie aber nach der Notenvergabe wieder, es ist nicht unsere)
 * Linux-Betriebssystem mit grafischer Oberfläche
 * Python 3.x und Dependencies
-* Vier farbige Spielsteine (in der Abgabe enthalten, wir brauchen sie aber nach der Notenvergabe wieder, es sind nicht unsere)
+* Vier farbige Spielsteine mit 30mm Durchmesser (in der Abgabe enthalten, wir brauchen sie aber nach der Notenvergabe wieder, es sind nicht unsere)
 
 
 *Äußere Umstände:*

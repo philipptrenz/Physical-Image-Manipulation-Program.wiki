@@ -188,8 +188,8 @@ Auch die Python Imageing Library (PIL) fand nicht ihren Weg in die Endabgabe, da
 
 Wir schließen nicht aus, dass sich die Installation als schwierig gestalten kann.
 Schwierige Lichtsituationen, falsche Abstände zwischen der Kamera und den Spielsteinen oder ein problematischer Untergrund können das Programm beeinflussen.
-Aus diesem Grund geschah sowohl die Entwicklung im MoCap, als auch die Vorführung des Prototypen unter sorgfältig kontrollierten Umständen.
-Sollte die Installation daher nicht glücken, können wir die getestete Umgebung im MoCap erneut aufbauen.
+Aus diesem Grund geschah sowohl die Entwicklung im Motion Capture Labor, als auch die Vorführung des Prototypen unter sorgfältig kontrollierten Umständen.
+Sollte die Installation daher nicht glücken, können wir die getestete Umgebung im Motion Capture Labor erneut aufbauen.
 
 ## 4.3 Nutzung
 

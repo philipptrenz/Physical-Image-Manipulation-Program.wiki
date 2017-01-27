@@ -236,3 +236,7 @@ Sobald das Programm beginnt, die Steine zu erkennen und das projizierte Bild ent
 
 
 # 5. Fazit
+
+- Zu verbessern wäre...
+- Phillips fazit
+- Davids fazit

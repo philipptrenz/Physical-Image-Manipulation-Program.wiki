@@ -153,13 +153,14 @@ Diese Bibliothek wurde sowohl zur Ansteuerung der Webcam, als auch als User Inte
 
 ### Verworfene Technologien
 
-#### Jupiter Notebooks 
+Im Laufe des Projektes wurden einige Technologien verwendet, die nicht im Endergebnis auftauchen.
+So wurde zu Beginn mit den Jupiter Notebooks programmiert und matplotlib zur Visualisierung verwendet, wie es im Seminar gezeigt wurde.
+Nach dem Wechsel zum Raspberry Pi jedoch fand die Programmierung ohne die Notebooks statt und als grafische Nutzerschnittstelle wurde, nach kurzen Ausprobieren von Tkinter (dem standard Python UI-Toolkit) und Kivy, PyQt verwendet.
+PyQt ist eine Schnittstelle zur populären Qt Bibliothek, einer der umfangreichsten Interface Bibliotheken überhaupt.
+Der Vorteil an PyQt ist, dass es quasi nichts gibt, was sich nicht umsetzen ließe, zudem war die Bedienung, dank einer gewissen Ähnlichkeit zu Java Swing, relativ einfach.
+Letztlich jedoch wich PyQt der Pygame Bilbiothek, da sie es einfacher gestaltete, die Bilder der laufenden Kamera direkt anzuzeigen.
 
-#### matplotlib
 
-#### Pillow
-
-#### pyQT
 
 
 # 4. Bedienung

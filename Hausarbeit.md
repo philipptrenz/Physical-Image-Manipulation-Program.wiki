@@ -148,8 +148,8 @@ Die Algorithmen von scikit-image wurde in diesem Projekt verwendet, um die gefor
 ### pygame
 
 pygame ist eine freie Bibliothek für Python zur Erstellung von Multimedia-Anwendung, wie Spiele. (Quelle: http://www.pygame.org/lofi.html, 26.01.2017)
-
 Diese Bibliothek wurde sowohl zur Ansteuerung der Webcam, als auch als User Interface verwendet.
+Ein wieder auftretender Stolperstein war das Umrechnen von X-Y-Koordinaten (wie in pygame) zu Y-X-Arrays wie in Numpy.
 
 ### Verworfene Technologien
 

@@ -187,14 +187,14 @@ Auch die Python Imageing Library (PIL) fand nicht ihren Weg in die Endabgabe, da
 
 ```
 # Benötigte Dependencies installieren
-sudo apt-get install git mercurial python3 python3-pip
+sudo apt-get install git python3 python3-pip python3-matplotlib
 
 # Github-Repository clonen
 git clone https://github.com/philipptrenz/Physical-Image-Manipulation-Program
 cd Physical-Image-Manipulation-Program
 
 # scikit-image installieren
-pip3 install scikit-image
+pip3 install scikit-image scipy
 
 # Dependencies für pygame
 sudo apt-get install mercurial python3-dev python3-setuptools python3-numpy python3-opengl \
@@ -211,14 +211,10 @@ cd pygame
 python3 setup.py build
 sudo python3 setup.py install
  
-# Run some tests
+# Testen der Installation
 python3 -m pygame.tests
-python3 -m pygame.examples/aacircle
-python3 -m pygame.examples/aliens
-python3 -m pygame.examples/freetype_misc
-python3 -m pygame.examples/glcube
-python3 -m pygame.examples/sound
-python3 -m pygame.examples/stars
+
+cd ../
 
 # Physical-Image-Manipulation-Program starten
 python3 start.py

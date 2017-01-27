@@ -185,7 +185,7 @@ Auch die Python Imageing Library (PIL) fand nicht ihren Weg in die Endabgabe, da
 
 ## 4.2 Installation
 
-`
+```
 # Benötigte Dependencies installieren
 sudo apt-get install git mercurial python3 python3-pip
 
@@ -220,7 +220,7 @@ python3 -m pygame.examples/glcube
 python3 -m pygame.examples/sound
 python3 -m pygame.examples/stars
 
-`
+```
 
 Wir schließen nicht aus, dass sich die Installation als schwierig gestalten kann.
 Schwierige Lichtsituationen, falsche Abstände zwischen der Kamera und den Spielsteinen oder ein problematischer Untergrund können das Programm beeinflussen.

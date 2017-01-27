@@ -158,8 +158,9 @@ So wurde zu Beginn mit den Jupiter Notebooks programmiert und matplotlib zur Vis
 Nach dem Wechsel zum Raspberry Pi jedoch fand die Programmierung ohne die Notebooks statt und als grafische Nutzerschnittstelle wurde, nach kurzen Ausprobieren von Tkinter (dem standard Python UI-Toolkit) und Kivy, PyQt verwendet.
 PyQt ist eine Schnittstelle zur populären Qt Bibliothek, einer der umfangreichsten Interface Bibliotheken überhaupt.
 Der Vorteil an PyQt ist, dass es quasi nichts gibt, was sich nicht umsetzen ließe, zudem war die Bedienung, dank einer gewissen Ähnlichkeit zu Java Swing, relativ einfach.
-Letztlich jedoch wich PyQt der Pygame Bilbiothek, da sie es einfacher gestaltete, die Bilder der laufenden Kamera direkt anzuzeigen.
+Letztlich jedoch wich PyQt der Pygame Bilbiothek, da sie es einfacher gestaltete, die Bilder der laufenden Kamera direkt anzuzeigen, statt sie (wie unter Qt) zunächst verarbeiten und in eine QPixmap (dem Standard Qt-Image Container) einpflegen zu müssen.
 
+Auch die Python Imageing Library (PIL) fand nicht ihren Weg in die Endabgabe, da sie nur zum Laden und Speichern von Bildern verwendet wurde, eine Aufgabe, die auch mit scikit-image erfüllt werden konnte.
 
 
 

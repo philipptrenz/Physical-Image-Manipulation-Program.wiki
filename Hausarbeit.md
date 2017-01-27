@@ -30,7 +30,7 @@ Zunächst selbst implementiert, haben wir in der (später näher erläuterten) S
 Letztlich war das finale ziel, ein Bild mittels des Verschiebens von gefärbten Spielsteinen auf einem Tisch, über dem eine Webcam plaziert wird, ein auf dem Bildschirm dargstelltes Bild zu transformieren, wie man es auch von dem Verformungstool aus Adobe Photoshop kennt. Durch die Verarbeitung eines Videostreams sollte eine kontinuierliche Verarbeitung der Bilddaten ermöglicht werden.
 
 
-# 2. Software-Aufbau
+# 2. Software-Aufbau (D bis 2.5)
 
 ## 2.1 Grundsätzliche Funktionsweise
 
@@ -116,7 +116,7 @@ Die erkannten Kreise werden anhand der Reihenfolge den Spielsteinen zugeordnet. 
 Im nächsten Schritt wird für die Farbe eines jeden Spielsteins ein erlaubter HSV-Wertebereich definiert.
 Da mehrere Kreise pro Stein erkannt wurden, kann aus deren Minimal- und Maximalwerten je Kanal eine Spanne zulässiger Kanalwerte gebildet werden.
 
-## 2.5 Verwendete Technologien
+## 2.5 Verwendete Technologien (bis 3 P)
 
 Im Laufe dieses Projektes wurde sich mit verschiedenen Softwaretechnologien und -Paketen beschäftigt. Hier wird ein Überblick und die Auswahl zur Implementierung des Projektes gegeben.
 

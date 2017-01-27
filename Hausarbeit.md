@@ -220,6 +220,9 @@ python3 -m pygame.examples/glcube
 python3 -m pygame.examples/sound
 python3 -m pygame.examples/stars
 
+# Physical-Image-Manipulation-Program starten
+python3 start.py
+
 ```
 
 Wir schließen nicht aus, dass sich die Installation als schwierig gestalten kann.

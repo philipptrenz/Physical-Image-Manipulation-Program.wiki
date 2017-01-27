@@ -182,7 +182,7 @@ Auch die Python Imageing Library (PIL) fand nicht ihren Weg in die Endabgabe, da
 * Ausgewogene Lichtsituation
 * Eine ebene, leere und nicht-spiegelnde Fläche mit genügend farblichem Kontrast zu den Spielsteinen
 * Platzierung der Kamera wie folgt:
-
+![](https://github.com/philipptrenz/Physical-Image-Manipulation-Program/blob/master/doku/setup.jpg?raw=true)
 
 ## 4.2 Installation
 

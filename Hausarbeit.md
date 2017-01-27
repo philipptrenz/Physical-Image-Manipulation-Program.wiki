@@ -174,7 +174,6 @@ Auch die Python Imageing Library (PIL) fand nicht ihren Weg in die Endabgabe, da
 *Systemvoraussetzungen:*
 * Video4Linux (V4L)-kompatible Kamera (Logitech B525 HD Webcam in der Abgabe enthalten, wir empfehlen sie zur Nutzung, da mit ihr getestet wurde, wir brauchen sie aber nach der Notenvergabe wieder, es ist nicht unsere)
 * Linux-Betriebssystem mit grafischer Oberfläche
-* Python 3.x und Dependencies
 * Vier farbige Spielsteine mit 30mm Durchmesser (in der Abgabe enthalten, wir brauchen sie aber nach der Notenvergabe wieder, es sind nicht unsere)
 
 
@@ -185,6 +184,43 @@ Auch die Python Imageing Library (PIL) fand nicht ihren Weg in die Endabgabe, da
 ![](https://github.com/philipptrenz/Physical-Image-Manipulation-Program/blob/master/doku/setup.jpg?raw=true)
 
 ## 4.2 Installation
+
+`
+# Benötigte Dependencies installieren
+sudo apt-get install git mercurial python3 python3-pip
+
+# Github-Repository clonen
+git clone https://github.com/philipptrenz/Physical-Image-Manipulation-Program
+cd Physical-Image-Manipulation-Program
+
+# scikit-image installieren
+pip3 install scikit-image
+
+# Dependencies für pygame
+sudo apt-get install mercurial python3-dev python3-setuptools python3-numpy python3-opengl \
+    libav-tools libsdl-image1.2-dev libsdl-mixer1.2-dev libsdl-ttf2.0-dev libsmpeg-dev \
+    libsdl1.2-dev libportmidi-dev libswscale-dev libavformat-dev libavcodec-dev \
+    libtiff5-dev libx11-6 libx11-dev fluid-soundfont-gm timgm6mb-soundfont \
+    xfonts-base xfonts-100dpi xfonts-75dpi xfonts-cyrillic fontconfig fonts-freefont-ttf
+
+# pygame repository clonen
+hg clone https://bitbucket.org/pygame/pygame
+ 
+# pygame installieren
+cd pygame
+python3 setup.py build
+sudo python3 setup.py install
+ 
+# Run some tests
+python3 -m pygame.tests
+python3 -m pygame.examples/aacircle
+python3 -m pygame.examples/aliens
+python3 -m pygame.examples/freetype_misc
+python3 -m pygame.examples/glcube
+python3 -m pygame.examples/sound
+python3 -m pygame.examples/stars
+
+`
 
 Wir schließen nicht aus, dass sich die Installation als schwierig gestalten kann.
 Schwierige Lichtsituationen, falsche Abstände zwischen der Kamera und den Spielsteinen oder ein problematischer Untergrund können das Programm beeinflussen.

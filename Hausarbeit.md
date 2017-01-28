@@ -237,6 +237,14 @@ Sobald das Programm beginnt, die Steine zu erkennen und das projizierte Bild ent
 
 # 5. Fazit (PD)
 
-- Zu verbessern wäre...
-- Phillips fazit
-- Davids fazit
+## 5.1 Zu verbessern wäre...
+Durch den Umschwung von der Idee des Damespiels auf das Bildmanipulierungprogramm ging zu Beginn der Arbeitsphase viel Zeit verloren, weswegen auch nach der Implementierung und Abgabe der Arbeit einige verbesserungswürdige Aspekte verbleiben.
+
+So wurde zwar viel Zeit damit verbracht, Farben zu konvertieren und kalibrieren, die zu akzeptierenden Kreisdurchmesser sind hingegen fest gesetzt, weswegen die Kamera sehr genau auf den Untergrund ausgerichtet werden muss.
+
+Ein grafisches Nutzerinterface wurde (mit Außnahme der Projektion) nicht implementiert, Anweisungen an den Nutzer werden auf der Kommandozeile ausgegeben und die Steuerung findet durch das Klicken der Maus auf den Videooutput oder das drücken einer Taste mit Fokus auf das Anzeigefenster statt.
+
+## 5.2 Fazit von David Rosenbusch
+war ok
+
+## 5.3 Fazit von Philipp Trenz

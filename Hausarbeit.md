@@ -237,7 +237,7 @@ Sobald das Programm beginnt, die Steine zu erkennen und das projizierte Bild ent
 
 # 5. Fazit (PD)
 
-## 5.1 Zu verbessern wäre...
+## 5.1 Zu verbessern wäre ...
 Durch den Umschwung von der Idee des Damespiels auf das Bildmanipulierungprogramm ging zu Beginn der Arbeitsphase viel Zeit verloren, weswegen auch nach der Implementierung und Abgabe der Arbeit einige verbesserungswürdige Aspekte verbleiben.
 
 So wurde zwar viel Zeit damit verbracht, Farben zu konvertieren und kalibrieren, die zu akzeptierenden Kreisdurchmesser sind hingegen fest gesetzt, weswegen die Kamera sehr genau auf den Untergrund ausgerichtet werden muss.
@@ -248,3 +248,9 @@ Ein grafisches Nutzerinterface wurde (mit Außnahme der Projektion) nicht implem
 war ok
 
 ## 5.3 Fazit von Philipp Trenz
+
+Mit einiger Vorerfahrung in Python für kleine Programme und Skripte, wurde mit der Erwartung an das Projekt gegangen, dass die Programmiersprache das kleinste Problem sei. Durch die Verwendung der Module, vor allem von numPy wurde jedoch klar, dass Python weit mehr Programmierparadigmen beherrscht, als bisher angenommen und die Vermischung jener stellte neue Herausforderungen dar.
+
+Was die Algorithmen der digitalen Bildverarbeitung betrifft, wurden zwei Punkte deutlich. Zum einen ist bei komplexen Themen meist nicht die Implementierung von Algorithmen erforderlich, da bereits verschiedene Wege zur Problemlösung bereits wissenschaftlich beschrieben wurden und genutzt werden. Jedoch ist dadurch die Komplexität nicht wesentlich geringer, da das Verständnis des Vorgehens zur korrekten Anwendung der Algorithmen zwingend erforderlich ist. Zum anderen wurde klar, dass die Implementierung eigener Algorithmen meist wesentlich ineffizienter ist als die Verwendung von optimierten Implementierungen aus etablierten Modulen oder Bibliotheken. Von der Fehleranfälligkeit des eigenen Codes ganz zu schweigen.
+
+Das Projekt hat einen guten Eindruck über die Komplexität des Feldes der digitalen Bildverarbeitung gegeben, obwohl zur Implementierung nur ein sehr kleiner Teil dieses Bereiches beleuchtet wurde. Dabei wurde ebenfalls deutlich, welche hohen Anforderungen an heutige bildverarbeitende Hard- und Software gestellt werden. Für zeitkritische Anwendungen, wie dem autonomen Fahren von Fahrzeugen, in welchen häufig kameragestützte Anwendungen als primäre oder sekundäre Einrichtungen genutzt werden, werden die hohen Anforderungen besonders deutlich.

@@ -244,16 +244,18 @@ So wurde zwar viel Zeit damit verbracht, Farben zu konvertieren und kalibrieren,
 
 Ein grafisches Nutzerinterface wurde (mit Außnahme der Projektion) nicht implementiert, Anweisungen an den Nutzer werden auf der Kommandozeile ausgegeben und die Steuerung findet durch das Klicken der Maus auf den Video-Output oder das Drücken einer Taste mit Fokus auf das Anzeigefenster statt. Dass die Textanweisungen außerhalb der UI im Terminal erfolgen, ist nicht intuitiv. Aufforderungen zu Nutzereingaben sollten besser im pygame-Fenster erfolgen, das Terminal ausschließlich für Debug-Meldungen genutzt werden.
 
+Zuletzt könnte auch die Performance sicherlich verbessert werden, beispielsweise durch die Vermeidung von FileIO-Operationen und eine ausgeklügeltere Aufgabenverteilung auf mehrere Threads.
+
 ## 5.2 Fazit von David Rosenbusch
 
-Das Projekt war sowohl spannend, als auch stellenweise enttäuschend, frustrierend, zugleich aber auch unbestreitbar lehrreich.
-Spannend war die Arbeit sowohl durch den Einsatz einer neuen (und etwas fremdartigen) Programmiersprache, durch Performanceherausforderungen und die sehr umfangreichen, wie auch teilweise eigentümlichen Bibliotheken.
+Spannend war die Arbeit sowohl durch den Einsatz einer neuen (und etwas fremdartigen) Programmiersprache, durch Performanceherausforderungen und die sehr umfangreichen, wie auch inkonsistenten Bibliotheken.
+Die Skriptsprache Python und Grundlagen der Digitalen Bildverarbeitung sind ohne Zweifel eine wertvolle Erweiterung unserer Kompetenzen, wie auch das erneute Auseinandersetzen mit verschiedenen Farbmodellen.
 
-Enttäuscht hat mich, dass wir unsere ursprüngliche Idee eines auf visueller Erkennung basierenden Damespiels nicht umsetzten, sondern aus Zeitgründen auf die kurzweiligere, aber weniger anspruchsvolle Idee der Bildverzerrung umsteigen mussten.
+Darüber hinaus wurde ein Eindruck gewonnen, welch komplexe Systeme und Algorithmen in moderner Bildverarbeitung zusammenspielen und wie ihre Verknüpfung in den verschiedensten Bereichen, von den vielfältigen Möglichkeiten der Bildanalyse, Videoüberwachung, bis hin zur Mediengestaltung, zu spannenden und innovativen Softwarelösungen führen.
 
-Frustriert hat mich, wie das Implementieren einfacher Funktionen sich durch eine etwas undurchsichtige und fremdartige Syntax, sowie durch die Unsicherheit durch das Fehlen von Typsicherheit als schwierig und langwierig herausstellen kann.
+Aus diesen Gründen ziehe ich, trotz der vielen Schwierigkeiten und dem hohen Arbeitsaufwand, ein positives Fazit und bin mit der Hausarbeit zufrieden.
 
-Lehrreich war das Projekt schließlich in vielfacher Hinsicht, sei es durch das Auseinandersetzen mit dem alternativen HSV-Farbmodell, dem Hough-Transformation Algorithmus, dem Einrichten einer Python Arbeitsumgebung, 
+Ein Wehrmutstropfen ist, dass die ursprüngliche Idee eines auf visueller Erkennung basierenden Damespiels nicht umgesetzt, sondern aus Zeitgründen auf die kurzweiligere, dafür weniger anspruchsvolle Idee der Bildverzerrung umgeschwenkt wurde.
 
 ## 5.3 Fazit von Philipp Trenz
 

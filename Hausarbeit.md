@@ -246,14 +246,19 @@ Ein grafisches Nutzerinterface wurde (mit Außnahme der Projektion) nicht implem
 
 ## 5.2 Fazit von David Rosenbusch
 
-Philipp ist ein Traum eines Team-Partners. Seine Python-Skills sind göttlich und er kommt immer zur rechten Zeit mit einem viel besseren Algorithmus als mein eigener um die Ecke, sodass mein messy code zum Glück überflüssig ist.
+Das Projekt war sowohl spannend, als auch stellenweise enttäuschend, frustrierend, zugleich aber auch unbestreitbar lehrreich.
+Spannend war die Arbeit sowohl durch den Einsatz einer neuen (und etwas fremdartigen) Programmiersprache, durch Performanceherausforderungen und die sehr umfangreichen, wie auch teilweise eigentümlichen Bibliotheken.
 
-**BITTE ÜBERARBEITEN; NUR EIN VORSCHLAG**
+Enttäuscht hat mich, dass wir unsere ursprüngliche Idee eines auf visueller Erkennung basierenden Damespiels nicht umsetzten, sondern aus Zeitgründen auf die kurzweiligere, aber weniger anspruchsvolle Idee der Bildverzerrung umsteigen mussten.
+
+Frustriert hat mich, wie das Implementieren einfacher Funktionen sich durch eine etwas undurchsichtige und fremdartige Syntax, sowie durch die Unsicherheit durch das Fehlen von Typsicherheit als schwierig und langwierig herausstellen kann.
+
+Lehrreich war das Projekt schließlich in vielfacher Hinsicht, sei es durch das Auseinandersetzen mit dem alternativen HSV-Farbmodell, dem Hough-Transformation Algorithmus, dem Einrichten einer Python Arbeitsumgebung, 
 
 ## 5.3 Fazit von Philipp Trenz
 
 Mit einiger Vorerfahrung in Python für kleine Programme und Skripte, wurde mit der Erwartung an das Projekt gegangen, dass die Programmiersprache das kleinste Problem sei. Durch die Verwendung der Module, vor allem von numPy wurde jedoch klar, dass Python weit mehr Programmierparadigmen beherrscht, als bisher angenommen und die Vermischung jener stellte neue Herausforderungen dar.
 
-Was die Algorithmen der digitalen Bildverarbeitung betrifft, wurden zwei Punkte deutlich. Zum einen ist bei komplexen Themen meist nicht die Implementierung von Algorithmen erforderlich, da bereits verschiedene Wege zur Problemlösung bereits wissenschaftlich beschrieben wurden und genutzt werden. Jedoch ist dadurch die Komplexität nicht wesentlich geringer, da das Verständnis des Vorgehens zur korrekten Anwendung der Algorithmen zwingend erforderlich ist. Zum anderen wurde klar, dass die Implementierung eigener Algorithmen meist wesentlich ineffizienter ist als die Verwendung von optimierten Implementierungen aus etablierten Modulen oder Bibliotheken. Von der Fehleranfälligkeit des eigenen Codes ganz zu schweigen.
+Was die Algorithmen der digitalen Bildverarbeitung betrifft, wurden zwei Punkte deutlich. Zum einen ist bei komplexen Themen meist nicht die Implementierung von Algorithmen erforderlich, da verschiedene Wege zur Problemlösung bereits wissenschaftlich beschrieben wurden und genutzt werden. Jedoch ist dadurch die Komplexität nicht wesentlich geringer, da das Verständnis des Vorgehens zur korrekten Anwendung der Algorithmen zwingend erforderlich ist. Zum anderen wurde klar, dass die Implementierung eigener Algorithmen meist wesentlich ineffizienter ist als die Verwendung von optimierten Implementierungen aus etablierten Modulen oder Bibliotheken. Von der Fehleranfälligkeit des eigenen Codes ganz zu schweigen.
 
 Das Projekt hat einen guten Eindruck über die Komplexität des Feldes der digitalen Bildverarbeitung gegeben, obwohl zur Implementierung nur ein sehr kleiner Teil dieses Bereiches beleuchtet wurde. Dabei wurde ebenfalls deutlich, welche hohen Anforderungen an heutige bildverarbeitende Hard- und Software gestellt werden. Für zeitkritische Anwendungen, wie dem autonomen Fahren von Fahrzeugen, in welchen häufig kameragestützte Anwendungen als primäre oder sekundäre Einrichtungen genutzt werden, werden die hohen Anforderungen besonders deutlich.

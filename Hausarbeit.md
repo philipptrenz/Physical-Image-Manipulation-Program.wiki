@@ -253,7 +253,7 @@ Die Skriptsprache Python und Grundlagen der Digitalen Bildverarbeitung sind ohne
 
 Darüber hinaus wurde ein Eindruck gewonnen, welch komplexe Systeme und Algorithmen in moderner Bildverarbeitung zusammenspielen und wie ihre Verknüpfung in den verschiedensten Bereichen, von den vielfältigen Möglichkeiten der Bildanalyse, Videoüberwachung, bis hin zur Mediengestaltung, zu spannenden und innovativen Softwarelösungen führen.
 
-Aus diesen Gründen ziehe ich, trotz der vielen Schwierigkeiten und dem hohen Arbeitsaufwand, ein positives Fazit und bin mit der Hausarbeit zufrieden.
+Aus diesen Gründen ziehe ich, trotz und zugleich wegen vielen aufgetretenen Schwierigkeiten und dem hohen Arbeitsaufwand, ein positives Fazit und bin mit der Hausarbeit zufrieden.
 
 Ein Wehrmutstropfen ist, dass die ursprüngliche Idee eines auf visueller Erkennung basierenden Damespiels nicht umgesetzt, sondern aus Zeitgründen auf die kurzweiligere, dafür weniger anspruchsvolle Idee der Bildverzerrung umgeschwenkt wurde.
 
